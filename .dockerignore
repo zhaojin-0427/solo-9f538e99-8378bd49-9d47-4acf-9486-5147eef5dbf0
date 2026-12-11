@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+tests/corpus/
+data/
+.git/
+*.log
+.pytest_cache/

@@ -1,0 +1,10 @@
+# Local runtime / scratch
+/data/
+/tmp/
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep the committed corpus (tests/corpus); ignore ad-hoc output dirs only.
+output/

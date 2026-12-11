@@ -1,0 +1,1 @@
+{"base_path":"/buses","prune_disabled":true,"ref_properties":[],"ops":[{"op":"add_node","path":"/buses/extra@27","properties":{"phandle":[14680103],"interrupt-parent":[1],"board-index":[39]}},{"op":"set","path":"/","property":"derived-index","value":[39]}]}
